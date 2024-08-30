@@ -1,1 +1,1 @@
-**A wiki**, what a great place to yap about how amazing my library is
+**A wiki**, what a great place if only I knew what to write here
